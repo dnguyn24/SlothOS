@@ -1,0 +1,7 @@
+This is the root directory of SlothOS. It lives on the second partition
+of the SD card and uses MyFS.
+
+The build copies the contents of disk/root/ into the image. Add files
+there to include them whenever you build a fresh disk.
+
+The kernel mounts the first partition, formatted as FAT32, at /fat.
